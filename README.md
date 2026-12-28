@@ -3,3 +3,5 @@
 Source of my personal website: https://alejandrarchbold.github.io
 
 The font is Newsreader, under the SIL Open Font License.
+
+`images/paper-2024.png` is Figure 9 of Zapata Rozo et al. (2024), Information Fusion, https://doi.org/10.1016/j.inffus.2024.102459, under the CC BY-NC-ND 4.0 license.
