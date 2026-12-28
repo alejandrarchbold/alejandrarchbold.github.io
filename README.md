@@ -2,4 +2,4 @@
 
 Source of my personal website: https://alejandrarchbold.github.io
 
-The fonts are Bricolage Grotesque and Source Sans 3, both under the SIL Open Font License.
+The font is Newsreader, under the SIL Open Font License.
